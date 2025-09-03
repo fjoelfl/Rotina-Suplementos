@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Rotina de Suplementação</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: #1f1f1f;
+            justify-content: center;
+        }
+        .tab-button {
+            flex: 1 1 100px;
+            padding: 10px;
+            cursor: pointer;
+            background-color: #2c2c2c;
+            border: none;
+            color: #e0e0e0;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .tab-button:hover, .tab-button.active {
+            background-color: #4caf50;
+        }
+        .tab-content {
+            display: none;
+            padding: 15px;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        h2 {
+            color: #90caf9;
+            border-bottom: 1px solid #4caf50;
+            margin-top: 20px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+            font-size: 1em;
+        }
+        input[type="checkbox"] {
+            transform: scale(1.2);
+            margin-right: 10px;
+        }
+        @media (max-width: 600px) {
+            .tab-button {
+                font-size: 0.9em;
+                padding: 8px;
+            }
+            h2 {
+                font-size: 1.1em;
+            }
+            label {
+                font-size: 0.95em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="tabs">
+<button class="tab-button active" onclick="showTab('Segunda-feira')">Segunda-feira</button>
+<button class="tab-button" onclick="showTab('Terça-feira')">Terça-feira</button>
+<button class="tab-button" onclick="showTab('Quarta-feira')">Quarta-feira</button>
+<button class="tab-button" onclick="showTab('Quinta-feira')">Quinta-feira</button>
+<button class="tab-button" onclick="showTab('Sexta-feira')">Sexta-feira</button>
+<button class="tab-button" onclick="showTab('Sábado')">Sábado</button>
+<button class="tab-button" onclick="showTab('Domingo')">Domingo</button>
+</div>
+<div id="Segunda-feira" class="tab-content active">
+<h2>04:30h - Pré-treino</h2>
+<label><input type="checkbox" id="Segunda-feira_04:30h_-_Pré-treino_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<label><input type="checkbox" id="Segunda-feira_04:30h_-_Pré-treino_🍌_Banana"> 🍌 Banana</label>
+<h2>06:30h - Pós-treino</h2>
+<label><input type="checkbox" id="Segunda-feira_06:30h_-_Pós-treino_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Segunda-feira_06:30h_-_Pós-treino_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<label><input type="checkbox" id="Segunda-feira_06:30h_-_Pós-treino_🧪_NAC_600mg"> 🧪 NAC 600mg</label>
+<h2>07:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Segunda-feira_07:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Segunda-feira_07:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Segunda-feira_07:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>10:00h - Lanche</h2>
+<label><input type="checkbox" id="Segunda-feira_10:00h_-_Lanche_🍎Fruta_+_Iogurte_Proteico"> 🍎Fruta + Iogurte Proteico</label>
+<h2>12:30h - Almoço</h2>
+<label><input type="checkbox" id="Segunda-feira_12:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Segunda-feira_12:30h_-_Almoço_☀️_Dprev_(1x/semana)"> ☀️ Dprev (1x/semana)</label>
+<label><input type="checkbox" id="Segunda-feira_12:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Segunda-feira_12:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>15:30h - Lanche</h2>
+<label><input type="checkbox" id="Segunda-feira_15:30h_-_Lanche_🍎Fruta_+_Iogurte_Proteico_+_Aveia"> 🍎Fruta + Iogurte Proteico + Aveia</label>
+<h2>18:30h - Jantar</h2>
+<label><input type="checkbox" id="Segunda-feira_18:30h_-_Jantar_🧬_Formula_Hormonal(noite)"> 🧬 Formula Hormonal(noite)</label>
+<h2>21:00h - Ceia</h2>
+<label><input type="checkbox" id="Segunda-feira_21:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Segunda-feira_21:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+<div id="Terça-feira" class="tab-content">
+<h2>04:30h - Pré-treino</h2>
+<label><input type="checkbox" id="Terça-feira_04:30h_-_Pré-treino_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<label><input type="checkbox" id="Terça-feira_04:30h_-_Pré-treino_🍌_Banana"> 🍌 Banana</label>
+<h2>06:30h - Pós-treino</h2>
+<label><input type="checkbox" id="Terça-feira_06:30h_-_Pós-treino_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Terça-feira_06:30h_-_Pós-treino_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<label><input type="checkbox" id="Terça-feira_06:30h_-_Pós-treino_🧪_NAC_600mg"> 🧪 NAC 600mg</label>
+<h2>07:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Terça-feira_07:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Terça-feira_07:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Terça-feira_07:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>10:00h - Lanche</h2>
+<label><input type="checkbox" id="Terça-feira_10:00h_-_Lanche_🍎Fruta_+_Iogurte_Proteico"> 🍎Fruta + Iogurte Proteico</label>
+<h2>12:30h - Almoço</h2>
+<label><input type="checkbox" id="Terça-feira_12:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Terça-feira_12:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Terça-feira_12:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>15:30h - Lanche</h2>
+<label><input type="checkbox" id="Terça-feira_15:30h_-_Lanche_🍎Fruta_+_Iogurte_Proteico_+_Aveia"> 🍎Fruta + Iogurte Proteico + Aveia</label>
+<h2>18:30h - Jantar</h2>
+<label><input type="checkbox" id="Terça-feira_18:30h_-_Jantar_🧬_Formula_Hormonal_(Noite)"> 🧬 Formula Hormonal (Noite)</label>
+<h2>21:00h - Ceia</h2>
+<label><input type="checkbox" id="Terça-feira_21:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Terça-feira_21:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+<div id="Quarta-feira" class="tab-content">
+<h2>06:00h - Ao acordar</h2>
+<label><input type="checkbox" id="Quarta-feira_06:00h_-_Ao_acordar_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<h2>06:30h - Suplementação</h2>
+<label><input type="checkbox" id="Quarta-feira_06:30h_-_Suplementação_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Quarta-feira_06:30h_-_Suplementação_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<h2>07:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Quarta-feira_07:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Quarta-feira_07:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Quarta-feira_07:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>10:00h - Lanche</h2>
+<label><input type="checkbox" id="Quarta-feira_10:00h_-_Lanche_🍎Fruta_+_Iogurte_Proteico"> 🍎Fruta + Iogurte Proteico</label>
+<h2>12:30h - Almoço</h2>
+<label><input type="checkbox" id="Quarta-feira_12:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Quarta-feira_12:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Quarta-feira_12:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>15:30h - Lanche</h2>
+<label><input type="checkbox" id="Quarta-feira_15:30h_-_Lanche_🍎Fruta_+_Iogurte_Proteico_+_Aveia"> 🍎Fruta + Iogurte Proteico + Aveia</label>
+<h2>18:30h - Jantar</h2>
+<label><input type="checkbox" id="Quarta-feira_18:30h_-_Jantar_🧬_Formula_Hormonal_(Noite)"> 🧬 Formula Hormonal (Noite)</label>
+<h2>21:00h - Ceia</h2>
+<label><input type="checkbox" id="Quarta-feira_21:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Quarta-feira_21:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+<div id="Quinta-feira" class="tab-content">
+<h2>04:30h - Pré-treino</h2>
+<label><input type="checkbox" id="Quinta-feira_04:30h_-_Pré-treino_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<label><input type="checkbox" id="Quinta-feira_04:30h_-_Pré-treino_🍌_Banana"> 🍌 Banana</label>
+<h2>06:30h - Pós-treino</h2>
+<label><input type="checkbox" id="Quinta-feira_06:30h_-_Pós-treino_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Quinta-feira_06:30h_-_Pós-treino_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<label><input type="checkbox" id="Quinta-feira_06:30h_-_Pós-treino_🧪_NAC_600mg"> 🧪 NAC 600mg</label>
+<h2>07:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Quinta-feira_07:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Quinta-feira_07:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Quinta-feira_07:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>10:00h - Lanche</h2>
+<label><input type="checkbox" id="Quinta-feira_10:00h_-_Lanche_🍎Fruta_+_Iogurte_Proteico"> 🍎Fruta + Iogurte Proteico</label>
+<h2>12:30h - Almoço</h2>
+<label><input type="checkbox" id="Quinta-feira_12:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Quinta-feira_12:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Quinta-feira_12:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>15:30h - Lanche</h2>
+<label><input type="checkbox" id="Quinta-feira_15:30h_-_Lanche_🍎Fruta_+_Iogurte_Proteico_+_Aveia"> 🍎Fruta + Iogurte Proteico + Aveia</label>
+<h2>18:30h - Jantar</h2>
+<label><input type="checkbox" id="Quinta-feira_18:30h_-_Jantar_🧬_Formula_Hormonal_(Noite)"> 🧬 Formula Hormonal (Noite)</label>
+<h2>21:00h - Ceia</h2>
+<label><input type="checkbox" id="Quinta-feira_21:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Quinta-feira_21:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+<div id="Sexta-feira" class="tab-content">
+<h2>04:30h - Pré-treino</h2>
+<label><input type="checkbox" id="Sexta-feira_04:30h_-_Pré-treino_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<label><input type="checkbox" id="Sexta-feira_04:30h_-_Pré-treino_🍌_Banana"> 🍌 Banana</label>
+<h2>06:30h - Pós-treino</h2>
+<label><input type="checkbox" id="Sexta-feira_06:30h_-_Pós-treino_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Sexta-feira_06:30h_-_Pós-treino_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<label><input type="checkbox" id="Sexta-feira_06:30h_-_Pós-treino_🧪_NAC_600mg"> 🧪 NAC 600mg</label>
+<h2>07:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Sexta-feira_07:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Sexta-feira_07:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Sexta-feira_07:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>10:00h - Lanche</h2>
+<label><input type="checkbox" id="Sexta-feira_10:00h_-_Lanche_🍎Fruta_+_Iogurte_Proteico"> 🍎Fruta + Iogurte Proteico</label>
+<h2>12:30h - Almoço</h2>
+<label><input type="checkbox" id="Sexta-feira_12:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Sexta-feira_12:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Sexta-feira_12:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>15:30h - Lanche</h2>
+<label><input type="checkbox" id="Sexta-feira_15:30h_-_Lanche_🍎Fruta_+_Iogurte_Proteico_+_Aveia"> 🍎Fruta + Iogurte Proteico + Aveia</label>
+<h2>18:30h - Jantar</h2>
+<label><input type="checkbox" id="Sexta-feira_18:30h_-_Jantar_🧬_Formula_Hormonal_(Noite)"> 🧬 Formula Hormonal (Noite)</label>
+<h2>21:00h - Ceia</h2>
+<label><input type="checkbox" id="Sexta-feira_21:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Sexta-feira_21:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+<div id="Sábado" class="tab-content">
+<h2>07:00h - Ao acordar</h2>
+<label><input type="checkbox" id="Sábado_07:00h_-_Ao_acordar_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<h2>08:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Sábado_08:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Sábado_08:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Sábado_08:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>10:00h - Treino</h2>
+<label><input type="checkbox" id="Sábado_10:00h_-_Treino_🏋️_Musculação"> 🏋️ Musculação</label>
+<h2>11:00h - Pós-treino</h2>
+<label><input type="checkbox" id="Sábado_11:00h_-_Pós-treino_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Sábado_11:00h_-_Pós-treino_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<h2>13:30h - Almoço</h2>
+<label><input type="checkbox" id="Sábado_13:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Sábado_13:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Sábado_13:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>19:30h - Jantar</h2>
+<label><input type="checkbox" id="Sábado_19:30h_-_Jantar_🧬__Formula_Hormonal_(noite)"> 🧬  Formula Hormonal (noite)</label>
+<h2>22:00h - Ceia</h2>
+<label><input type="checkbox" id="Sábado_22:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Sábado_22:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+<div id="Domingo" class="tab-content">
+<h2>07:00h - Ao acordar</h2>
+<label><input type="checkbox" id="Domingo_07:00h_-_Ao_acordar_💊_B12_sublingual"> 💊 B12 sublingual</label>
+<h2>07:30h - Suplementação</h2>
+<label><input type="checkbox" id="Domingo_07:30h_-_Suplementação_🥤_Whey"> 🥤 Whey</label>
+<label><input type="checkbox" id="Domingo_07:30h_-_Suplementação_💪_Creatina_3g"> 💪 Creatina 3g</label>
+<h2>08:00h - Café da manhã</h2>
+<label><input type="checkbox" id="Domingo_08:00h_-_Café_da_manhã_🧬_Formula_Hormonal_(manhã)"> 🧬 Formula Hormonal (manhã)</label>
+<label><input type="checkbox" id="Domingo_08:00h_-_Café_da_manhã_🐟_Ômega_3_(2_cápsulas)"> 🐟 Ômega 3 (2 cápsulas)</label>
+<label><input type="checkbox" id="Domingo_08:00h_-_Café_da_manhã_⚡_Coenzima_Q10"> ⚡ Coenzima Q10</label>
+<h2>12:30h - Almoço</h2>
+<label><input type="checkbox" id="Domingo_12:30h_-_Almoço_🌿_Formula_Vitamínica"> 🌿 Formula Vitamínica</label>
+<label><input type="checkbox" id="Domingo_12:30h_-_Almoço_☀️_Dprev_(1x/semana)"> ☀️ Dprev (1x/semana)</label>
+<label><input type="checkbox" id="Domingo_12:30h_-_Almoço_⚡_Coenzima_Q10_(2ª_cápsula)"> ⚡ Coenzima Q10 (2ª cápsula)</label>
+<label><input type="checkbox" id="Domingo_12:30h_-_Almoço_🌰_Óleo_de_Semente_de_Abóbora"> 🌰 Óleo de Semente de Abóbora</label>
+<h2>15:30h - Lanche</h2>
+<label><input type="checkbox" id="Domingo_15:30h_-_Lanche_🍎Fruta_+_Iogurte_Proteico_+_Aveia"> 🍎Fruta + Iogurte Proteico + Aveia</label>
+<h2>18:30h - Jantar</h2>
+<label><input type="checkbox" id="Domingo_18:30h_-_Jantar_🧬_Formula_Hormonal_(noite)"> 🧬 Formula Hormonal (noite)</label>
+<h2>21:00h - Ceia</h2>
+<label><input type="checkbox" id="Domingo_21:00h_-_Ceia_🧠_Glutamina_3g"> 🧠 Glutamina 3g</label>
+<label><input type="checkbox" id="Domingo_21:00h_-_Ceia_🍎_Fruta_+_Castanha"> 🍎 Fruta + Castanha</label>
+</div>
+
+<script>
+function showTab(day) {
+    document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+    document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+    document.getElementById(day).classList.add('active');
+    event.target.classList.add('active');
+}
+
+// Save and load checkbox states
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll("input[type='checkbox']").forEach(function(checkbox) {
+        const saved = localStorage.getItem(checkbox.id);
+        if (saved === "true") {
+            checkbox.checked = true;
+        }
+        checkbox.addEventListener("change", function() {
+            localStorage.setItem(checkbox.id, checkbox.checked);
+        });
+    });
+});
+</script>
+</body>
+</html>
